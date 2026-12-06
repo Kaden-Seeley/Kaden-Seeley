@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 16 year old programmer.<br>🇺🇸 Based in the US.<br><br>💼 I'm looking to collaborate on mostly anything.<br>🌱 I'm currently learning C, Java.<br>
+👋 17 year old programmer.<br>🇺🇸 Based in the US.<br><br>💼 I'm looking to collaborate on mostly anything.<br>🌱 I'm currently learning C, Java.<br>
 
 
 ## 🌐 Socials:
